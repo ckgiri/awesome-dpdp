@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+<rect width="1280" height="640" fill="#5b2333"/><rect x="740" width="540" height="640" fill="#fbf1ea"/>
+<g font-size="104" font-weight="700" letter-spacing="-3" fill="#fff"><text x="80" y="236">Awesome</text><text x="80" y="346">DPDP</text></g>
+<g font-size="32" fill="#f3d3cf"><text x="82" y="420">A curated list about India's</text><text x="82" y="462">data protection law</text></g>
+<text x="82" y="560" font-size="26" fill="#ffd36b">github.com/ckgiri/awesome-dpdp</text>
+<g font-size="31" font-weight="600" fill="#5b2333"><text x="800" y="140">Official texts</text><text x="800" y="216">Guides and checklists</text><text x="800" y="292">Children, staff, health, banks</text><text x="800" y="368">Court cases</text><text x="800" y="444">Courses and podcasts</text><text x="800" y="520">Open source tools</text></g><path d="M800 165H1220M800 241H1220M800 317H1220M800 393H1220M800 469H1220" stroke="#5b2333" stroke-opacity=".22" stroke-width="2"/>
+</svg>
