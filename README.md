@@ -174,6 +174,7 @@ These projects are young, and most have fewer than 25 stars. The notes come from
 - [DPDP Accelerator](https://github.com/wso2/dpdp-accelerator) - Examples and documents from WSO2. *(vendor)* (Apache-2.0)
 - [DPDP on AWS](https://github.com/riturajb/dpdp-on-aws) - A working setup for Amazon's cloud. (Apache-2.0)
 - [OpenDPDP](https://github.com/dpdpfoundation/opendpdp-spec) - A draft standard for consent, requests and leaks. (CC-BY-4.0)
+- [DPDP.js](https://github.com/dpdpjs/dpdp.js) - A consent and cookie banner for websites that keeps the record on your own server, with a [demo](https://dpdpjs.github.io/dpdp.js/). By the author of this list. (Apache-2.0)
 
 ### Finding personal data
 
