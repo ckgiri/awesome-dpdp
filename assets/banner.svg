@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Awesome DPDP. A curated list about India's data protection law." font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+<defs><clipPath id="c"><rect width="1200" height="360" rx="16"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="360" fill="#5b2333"/><rect x="700" width="500" height="360" fill="#fbf1ea"/></g>
+<g font-size="68" font-weight="700" letter-spacing="-2" fill="#fff"><text x="60" y="120">Awesome</text><text x="60" y="192">DPDP</text></g>
+<text x="62" y="244" font-size="24" fill="#f3d3cf">A curated list about India's data protection law</text>
+<text x="62" y="304" font-size="21" font-weight="600" fill="#ffd36b">DPDP Act, 2023 and DPDP Rules, 2025</text>
+<g font-size="23" font-weight="600" fill="#5b2333"><text x="750" y="66">Official texts</text><text x="750" y="116">Guides and checklists</text><text x="750" y="166">Children, staff, health, banks</text><text x="750" y="216">Court cases and news</text><text x="750" y="266">Courses and podcasts</text><text x="750" y="316">Open source tools</text></g>
+<path d="M750 83H1150M750 133H1150M750 183H1150M750 233H1150M750 283H1150" stroke="#5b2333" stroke-opacity=".22" stroke-width="2"/>
+</svg>

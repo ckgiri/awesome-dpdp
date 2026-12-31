@@ -1,10 +1,12 @@
-# Awesome DPDP
+<p align="center"><img src="assets/banner.svg" alt="Awesome DPDP: a curated list about India's Digital Personal Data Protection Act, 2023 and DPDP Rules, 2025" width="100%"></p>
 
-A curated list about India's **Digital Personal Data Protection Act, 2023** (DPDP Act) and the **DPDP Rules, 2025**: the official texts, clear explanations, guides for each industry, court cases, courses and open source tools.
+# Awesome DPDP: India's Digital Personal Data Protection Act
 
-New to the topic? Read the [government summary](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf) first, then follow the [DPDP Checklist](https://github.com/ckgiri/dpdp-checklist).
+A curated list about India's **Digital Personal Data Protection Act, 2023** (DPDP Act, also written DPDPA) and the **DPDP Rules, 2025**: the official texts, clear explanations, compliance checklists, guides for each industry, court cases, courses and open source tools.
 
-**Where things stand, 26 December 2026**
+New to the topic? Read the [overview](#what-is-the-dpdp-act) below, then the [government summary](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf). If you run a business, follow the [DPDP Checklist](https://github.com/ckgiri/dpdp-checklist).
+
+**Where things stand, 1 January 2027**
 
 - The Rules were published in November 2025. Most duties for businesses start in **May 2027**, 18 months later.
 - A plan to shorten this time was reported in January 2026. No official change was found.
@@ -15,6 +17,7 @@ New to the topic? Read the [government summary](https://static.pib.gov.in/WriteR
 
 ## Contents
 
+- [What is the DPDP Act?](#what-is-the-dpdp-act)
 - [Official texts](#official-texts)
 - [Start here](#start-here)
 - [Dates and news](#dates-and-news)
@@ -32,7 +35,65 @@ New to the topic? Read the [government summary](https://static.pib.gov.in/WriteR
 - [Podcasts and videos](#podcasts-and-videos)
 - [Open source tools](#open-source-tools)
 - [Who to follow](#who-to-follow)
+- [FAQ](#faq)
+- [Related guides](#related-guides)
 - [Contributing](#contributing)
+
+## What is the DPDP Act?
+
+DPDP stands for **Digital Personal Data Protection**. The DPDP Act, 2023 is India's law on how companies and government offices may use personal data, such as names, phone numbers, photos and Aadhaar numbers. The DPDP Rules, 2025 add the details.
+
+The main idea: tell people what you collect and why, have their consent or another reason the law allows, keep the data safe, and delete it when it is no longer needed.
+
+The letter **S** means a section of the Act, and **R** means one of the Rules.
+
+### Who is who
+
+| The law says | It means |
+|---|---|
+| **Data Principal** | The person the data is about |
+| **Data Fiduciary** | The company or office that decides why and how the data is used |
+| **Data Processor** | A company that handles the data for them, such as a hosting service |
+| **Significant Data Fiduciary** | One that the government names for extra duties, for example because of how much data it handles (S 10) |
+| **Consent Manager** | A registered service where people manage their consent in one place |
+| **Data Protection Board** | The body that will handle complaints and decide on penalties |
+
+### Rights of people
+
+- **See** a summary of their data and who it was shared with (S 11).
+- **Correct or delete** it, with some limits (S 12).
+- **Complain** to the company first, and then to the Board (S 13).
+- **Name a person** who can act for them if they die or cannot act (S 14).
+- **Withdraw consent** as easily as they gave it (S 6).
+
+### Duties of businesses
+
+- Give a clear notice when asking for consent, available in English and 22 Indian languages (S 5).
+- Protect the data with reasonable security (S 8, R 6).
+- Report every personal data breach to the Board and to the people affected (S 8, R 7).
+- Delete data when the purpose is over, unless a law says keep it (S 8, R 8).
+- Get a parent's consent before using the data of anyone under 18 (S 9, R 10).
+
+### Important dates
+
+| Date | What happens |
+|---|---|
+| August 2023 | The Act became law |
+| November 2025 | The Rules were published, and the rules about the Board started |
+| November 2026 | The rule on registering Consent Managers started |
+| **May 2027** | Most duties and rights start, 18 months after the Rules (R 1) |
+
+### Highest penalties
+
+These are the maximum amounts in the Schedule to the Act. One crore is 10 million.
+
+| What went wrong | Up to |
+|---|---:|
+| Data was not kept safe | ₹250 crore |
+| A breach was not reported | ₹200 crore |
+| Duties about children were broken | ₹200 crore |
+| Extra duties of a Significant Data Fiduciary were broken | ₹150 crore |
+| Most other duties | ₹50 crore |
 
 ## Official texts
 
@@ -206,6 +267,67 @@ These projects are young, and most have fewer than 25 stars. The notes come from
 - [Centre for Internet and Society](https://cis-india.org/internet-governance) - Research on internet policy.
 - [Vidhi Centre for Legal Policy](https://vidhilegalpolicy.in/) - Independent legal research.
 - [Ikigai Law](https://www.ikigailaw.com/) - A technology law and policy firm. *(law firm)*
+
+## FAQ
+
+### What is the full form of DPDP?
+
+Digital Personal Data Protection. DPDP Act and DPDPA are two short names for the same law.
+
+### Is the DPDP Act in force now?
+
+Only in part. The rules about the Data Protection Board started in November 2025. Most duties for businesses, and most rights for people, start in May 2027.
+
+### What is the DPDP compliance deadline?
+
+Around **13 May 2027**, 18 months after the Rules were published. A plan to shorten this was reported in January 2026, but no official change was found on 1 January 2027. See [Dates and news](#dates-and-news).
+
+### Who must follow the DPDP Act?
+
+Anyone who handles digital personal data in India, except for private or family use. Companies abroad are covered too, if they offer goods or services to people in India (S 3).
+
+### Are small businesses and startups exempt?
+
+Not automatically. The government may free some businesses, including recognized startups, from some duties (S 17). See [Checklists for businesses](#checklists-for-businesses).
+
+### What is the difference between DPDP and GDPR?
+
+GDPR is the European law. The ideas are similar, but the details differ. DPDP covers only digital data, treats everyone under 18 as a child, and has no separate group of "sensitive" data. See [DPDP and GDPR](#dpdp-and-gdpr).
+
+### Is consent always needed?
+
+No. The law lists other permitted uses, such as medical emergencies, some legal duties and certain work purposes (S 7). See [Consent](#consent).
+
+### How quickly must a data breach be reported?
+
+From May 2027, tell the Board and the affected people without delay, and send the Board the details within 72 hours (R 7). The separate CERT-In rule already applies and gives 6 hours for listed incidents. See [Data leaks](#data-leaks).
+
+### Can personal data be sent outside India?
+
+Yes, unless the government restricts a country (S 16). Other laws can be stricter, and the Rules allow extra limits for Significant Data Fiduciaries.
+
+### Does every company need a Data Protection Officer?
+
+No. Only Significant Data Fiduciaries must appoint one (S 10). Others still need a contact person who can answer questions about data.
+
+### Does the DPDP Act mention cookies?
+
+No. A cookie that helps to identify a person can still be personal data, and then the law applies.
+
+### Is there an official DPDP certificate?
+
+The Act does not name one. The [courses](#courses-and-certifications) in this list are training.
+
+## Related guides
+
+By the author of this list, free to read:
+
+- [What is DPDP?](https://github.com/ckgiri/what-is-dpdp) - Your rights as a person, and how to use them.
+- [DPDP Checklist](https://github.com/ckgiri/dpdp-checklist) - Steps for small businesses and startups.
+- [DPDP for eCommerce](https://github.com/ckgiri/dpdp-for-ecommerce) - The law told through one online order.
+- [DPDP Developer Guide](https://github.com/ckgiri/dpdp-developer-guide) - What the law means for your code.
+- [Breach72](https://github.com/ckgiri/breach72) - How to report a data breach in India, with templates.
+- [Delete My Data India](https://github.com/ckgiri/delete-my-data-india) - Ready letters that ask companies to delete your data.
 
 ## Contributing
 
