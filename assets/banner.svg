@@ -1,9 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Awesome DPDP. A curated list about India's data protection law." font-family="'Segoe UI', Arial, Helvetica, sans-serif">
-<defs><clipPath id="c"><rect width="1200" height="360" rx="16"/></clipPath></defs>
-<g clip-path="url(#c)"><rect width="1200" height="360" fill="#5b2333"/><rect x="700" width="500" height="360" fill="#fbf1ea"/></g>
-<g font-size="68" font-weight="700" letter-spacing="-2" fill="#fff"><text x="60" y="120">Awesome</text><text x="60" y="192">DPDP</text></g>
-<text x="62" y="244" font-size="24" fill="#f3d3cf">A curated list about India's data protection law</text>
-<text x="62" y="304" font-size="21" font-weight="600" fill="#ffd36b">DPDP Act, 2023 and DPDP Rules, 2025</text>
-<g font-size="23" font-weight="600" fill="#5b2333"><text x="750" y="66">Official texts</text><text x="750" y="116">Guides and checklists</text><text x="750" y="166">Children, staff, health, banks</text><text x="750" y="216">Court cases and news</text><text x="750" y="266">Courses and podcasts</text><text x="750" y="316">Open source tools</text></g>
-<path d="M750 83H1150M750 133H1150M750 183H1150M750 233H1150M750 283H1150" stroke="#5b2333" stroke-opacity=".22" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Awesome DPDP. Laws, guides and tools for India's Digital Personal Data Protection Act." font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+<rect width="1200" height="360" rx="16" fill="#5b2333"/>
+<text x="60" y="142" font-size="78" font-weight="700" letter-spacing="-2" fill="#fff">Awesome <tspan fill="#ffd36b">DPDP</tspan></text>
+<g font-size="28" fill="#fff"><text x="62" y="200">India's Digital Personal Data Protection</text><text x="62" y="238">Act, 2023 and Rules, 2025</text></g>
+<text x="62" y="296" font-size="23" fill="#f3d3cf">Laws, guides, court cases, courses and tools</text>
+<g transform="translate(710 40)"><rect x="22" y="-4" width="400" height="280" rx="18" fill="#8a4356" transform="rotate(5 222 136)"/>
+<rect width="400" height="280" rx="18" fill="#fbf1ea"/>
+<circle cx="54" cy="52" r="28" fill="#e9c9c0"/><circle cx="54" cy="45" r="10" fill="#5b2333"/><path d="M35 70a19 16 0 0 1 38 0z" fill="#5b2333"/>
+<text x="98" y="60" font-size="24" font-weight="700" fill="#5b2333">Personal data</text>
+<path d="M26 98H374M26 150H374M26 202H374" stroke="#5b2333" stroke-opacity=".16" stroke-width="2"/>
+<g font-size="21" fill="#7a3547"><text x="26" y="132">Phone</text><text x="26" y="184">Aadhaar</text></g>
+<g fill="#5b2333"><circle cx="150" cy="125" r="4.5"/><circle cx="165" cy="125" r="4.5"/><circle cx="180" cy="125" r="4.5"/><circle cx="195" cy="125" r="4.5"/><circle cx="210" cy="125" r="4.5"/><circle cx="225" cy="125" r="4.5"/><circle cx="240" cy="125" r="4.5"/><circle cx="255" cy="125" r="4.5"/><circle cx="270" cy="125" r="4.5"/><circle cx="285" cy="125" r="4.5"/><circle cx="150" cy="177" r="4.5"/><circle cx="165" cy="177" r="4.5"/><circle cx="180" cy="177" r="4.5"/><circle cx="195" cy="177" r="4.5"/><circle cx="222" cy="177" r="4.5"/><circle cx="237" cy="177" r="4.5"/><circle cx="252" cy="177" r="4.5"/><circle cx="267" cy="177" r="4.5"/><circle cx="294" cy="177" r="4.5"/><circle cx="309" cy="177" r="4.5"/><circle cx="324" cy="177" r="4.5"/><circle cx="339" cy="177" r="4.5"/></g>
+<text x="26" y="248" font-size="21" font-weight="600" fill="#5b2333">Consent</text>
+<rect x="142" y="224" width="62" height="34" rx="17" fill="#2f7d5b"/><circle cx="187" cy="241" r="13" fill="#fff"/>
+<g transform="translate(322 172)"><path d="M56 0C74 14 94 20 112 20V66C112 102 88 124 56 138C24 124 0 102 0 66V20C18 20 38 14 56 0Z" fill="#ffd36b" stroke="#5b2333" stroke-width="8" stroke-linejoin="round"/><path d="M32 68L50 86L82 50" fill="none" stroke="#5b2333" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></g></g>
 </svg>
