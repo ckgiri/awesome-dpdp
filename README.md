@@ -4,6 +4,8 @@
 
 A curated list about India's **Digital Personal Data Protection Act, 2023** (DPDP Act, also written DPDPA) and the **DPDP Rules, 2025**: the official texts, clear explanations, compliance checklists, guides for each industry, court cases, courses and open source tools.
 
+**[Search this list on the web page](https://ckgiri.github.io/awesome-dpdp/)**, where you can also hide links from companies that sell something.
+
 New to the topic? Read the [overview](#what-is-the-dpdp-act) below, then the [government summary](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf). If you run a business, follow the [DPDP Checklist](https://github.com/ckgiri/dpdp-checklist).
 
 **Where things stand, 1 January 2027**
