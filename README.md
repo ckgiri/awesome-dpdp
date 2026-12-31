@@ -196,6 +196,7 @@ These projects are young, and most have fewer than 25 stars. The notes come from
 - [Compliance self-assessment](https://github.com/sahilsinghi/dpdp-compliance-tool) - 66 questions with a report that stays on your computer. (MIT)
 - [Law to code](https://github.com/Wolfgangrush/dpdp-law-to-code) - Sections 5 to 16 of the Act written as Python. (MIT)
 - [finwipe](https://github.com/Das-rebel/finwipe) - For individuals: sends deletion requests to lenders and banks. (MIT)
+- [agentest](https://github.com/srpadmanabhuni/agentest) - Checks recorded AI agent traces for privacy failures, including consent, retention and personal data in tool calls. (Apache-2.0)
 
 ## Who to follow
 
