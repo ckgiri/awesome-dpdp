@@ -148,6 +148,7 @@ Six articles from the International Association of Privacy Professionals. The se
 - [Operational guide to the Rules](https://blog.ipleaders.in/dpdp-rules-2025-operational-compliance-guide/) - iPleaders, with steps for a data leak. (2026)
 - [A checklist by developers](https://dev.to/0x0elliot/dpdpa-will-kick-your-ass-you-need-this-checklist-2am8) - A relaxed read on DEV. (2026)
 - [What startups should prepare](https://yourstory.com/2025/11/with-data-protection-rules-notified-startups-need-to-prepare-for-a-pivotal-transition) - Aparajita Bharti in YourStory. (2025)
+- [India DPDP 2027 checklist and SIG Lite starter](https://github.com/KUSHALPURIRI7/dpdp-2027-and-sig-lite-starter) - A DPDP readiness checklist for startups, plus a starter security questionnaire and an InfoSec policy template. *(vendor)* (MIT)
 
 ## Consent
 
